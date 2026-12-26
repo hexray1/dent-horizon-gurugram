@@ -1,0 +1,207 @@
+{
+ "slug": "dent-horizon-gurugram",
+ "name": "Dent Horizon Dental Clinic",
+ "short_name": "Dent Horizon",
+ "brand_mark": "D",
+ "tagline": "Multi-Speciality Dental Clinic · Sector 57, Gurugram",
+ "city": "Gurugram",
+ "area": "Sector 57",
+ "state": "Haryana",
+ "pincode": "122011",
+ "address": "3503, Part 2, Sector 57, Gurugram, Haryana 122011",
+ "landmark": "Near Boom Plaza, Sector 57.",
+ "phone_display": "092207 62256",
+ "phone_tel": "+919220762256",
+ "whatsapp": null,
+ "email": null,
+ "rating": 5.0,
+ "review_count": 543,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Dent+Horizon+Dental+Clinic+Gurugram",
+ "maps_embed": null,
+ "site_url": "https://dent-horizon-gurugram.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Sunday",
+   "time": "10:00 AM – 8:00 PM"
+  }
+ ],
+ "hours_summary": "Open all days 10 AM – 8 PM",
+ "open_hours": {
+  "0": [
+   [
+    10,
+    20
+   ]
+  ],
+  "1": [
+   [
+    10,
+    20
+   ]
+  ],
+  "2": [
+   [
+    10,
+    20
+   ]
+  ],
+  "3": [
+   [
+    10,
+    20
+   ]
+  ],
+  "4": [
+   [
+    10,
+    20
+   ]
+  ],
+  "5": [
+   [
+    10,
+    20
+   ]
+  ],
+  "6": [
+   [
+    10,
+    20
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Vimanyu Kataria",
+  "role": "Oral & Maxillofacial Surgeon, Implantologist",
+  "qualifications": "BDS, MDS (Oral & Maxillofacial Surgery)",
+  "bio": [
+   "Dr. Vimanyu Kataria is the leading oral and maxillofacial surgeon at Dent Horizon, Sector 57, Gurugram. He completed his BDS in 2010 and MDS in Oral & Maxillofacial Surgery in 2015, with around 16 years of clinical experience recorded on public doctor listings.",
+   "He practices alongside Dr. Shikha Sharma Kataria (BDS, MDS Paedodontics & Preventive Dentistry), who leads children's dentistry and cosmetic care at the clinic. Together the doctor couple covers implants, wisdom-tooth surgery, root canal treatment, braces and kids' dentistry under one roof."
+  ],
+  "focus": [
+   "Dental Implants",
+   "Wisdom Tooth Surgery",
+   "Root Canal Treatment",
+   "Kids Dentistry"
+  ]
+ },
+ "languages": [
+  "Hindi",
+  "English"
+ ],
+ "services_listed": [
+  "dental-implants",
+  "root-canal",
+  "braces-aligners",
+  "crowns-bridges",
+  "cleaning-whitening",
+  "cosmetic-smile-design",
+  "kids-dentistry",
+  "oral-surgery"
+ ],
+ "facilities": [
+  "ISO 9001:2015 certified dental care centre",
+  "Multi-speciality team — oral surgeon + paediatric dentist"
+ ],
+ "consult_fee": "₹500",
+ "accent": {
+  "accent": "#1e5fb8",
+  "accent_d": "#174a8f",
+  "accent_soft": "#e3edfa",
+  "ink": "#0a1c33",
+  "ink_2": "#122c4d",
+  "glow": "rgba(30,95,184,.22)"
+ },
+ "reviews": [
+  {
+   "name": "Shivansh Agarwal",
+   "stars": 5,
+   "treatment": "Wisdom Tooth Extraction",
+   "text": "I had my wisdom tooth extraction done by Dr. Vimanyu and the entire experience was really positive."
+  },
+  {
+   "name": "Nikhil B.",
+   "stars": 5,
+   "treatment": "Wisdom Tooth Extraction",
+   "text": "I recently had a lower wisdom tooth extraction with Dr. Vimanyu, and the entire process was completely painless."
+  }
+ ],
+ "faqs": [
+  [
+   "Where is Dent Horizon located in Gurugram?",
+   "3503, Part 2, Sector 57, Gurugram, Haryana 122011, near Boom Plaza. Tap Get Directions for navigation."
+  ],
+  [
+   "What is the consultation fee at Dent Horizon?",
+   "Public listings (Practo) record a ₹500 consultation fee. Please call 092207 62256 to confirm the current fee before visiting."
+  ],
+  [
+   "Who are the doctors at Dent Horizon?",
+   "Dr. Vimanyu Kataria (BDS, MDS Oral & Maxillofacial Surgery) and Dr. Shikha Sharma Kataria (BDS, MDS Paedodontics & Preventive Dentistry) — a multi-speciality doctor couple."
+  ],
+  [
+   "Is Dent Horizon open on Sunday?",
+   "Yes, listed Google hours are 10 AM–8 PM on all seven days. Specialist timings can vary, so call ahead for a specific doctor."
+  ],
+  [
+   "Does the clinic treat children?",
+   "Yes — Dr. Shikha Sharma Kataria specialises in paedodontics (children's dentistry), including preventive and cosmetic care for young patients."
+  ]
+ ],
+ "copy": {
+  "hero_lines": [
+   "Specialist dentistry in *Sector 57*",
+   "surgery, implants & kids' care"
+  ],
+  "hero_sub": "Dent Horizon is an ISO 9001:2015 certified multi-speciality clinic in Gurugram, led by an oral surgeon and a paediatric dentist — rated 5.0 across 543 Google reviews.",
+  "why_intro": "Why Sector 57 families trust Dent Horizon for everything from wisdom teeth to children's braces.",
+  "why_points": [
+   [
+    "Two MDS specialists",
+    "An oral & maxillofacial surgeon plus a paediatric dentist — specialist care for adults and children in one clinic."
+   ],
+   [
+    "Painless surgery reputation",
+    "Google reviewers repeatedly call wisdom-tooth extractions here completely painless, with follow-up after treatment."
+   ],
+   [
+    "ISO certified systems",
+    "An ISO 9001:2015 certified dental care centre with documented sterilisation and quality processes."
+   ],
+   [
+    "Open every day",
+    "10 AM to 8 PM, all seven days — dental pain does not wait for Monday, and neither do we."
+   ]
+  ],
+  "about_intro": "A doctor-couple clinic where surgery, implants and children's dentistry meet specialist standards.",
+  "about_paras": [
+   "Dent Horizon Dental Clinic at 3503, Sector 57 Part 2, Gurugram, is a multi-speciality practice built around two specialists: Dr. Vimanyu Kataria, oral and maxillofacial surgeon and implantologist, and Dr. Shikha Sharma Kataria, paediatric dentist. That combination means complex extractions, implants and root canals are handled by a surgeon, while children are treated by a doctor trained specifically for young patients.",
+   "The clinic is ISO 9001:2015 certified and holds a 5.0 Google rating across 543 reviews, with patients praising clear explanations, spotless hygiene and post-treatment follow-up. Consultation is listed at ₹500 on Practo — call 092207 62256 to book."
+  ],
+  "doctor_intro": "Dr. Vimanyu Kataria, MDS oral surgeon, is known for painless extractions and explanations with clear visuals.",
+  "journey_intro": "Specialist diagnosis first, then a plan you fully understand before treatment begins.",
+  "reviews_intro": "543 Google reviews at 5.0 stars — patients mention painless surgery, polite doctors and a spotlessly clean clinic.",
+  "location_note": "3503, Part 2, Sector 57, near Boom Plaza, Gurugram — call 092207 62256 for directions or appointments.",
+  "footer_about": "Dent Horizon Dental Clinic, Sector 57 Gurugram — ISO certified multi-speciality care by Dr. Vimanyu & Dr. Shikha Kataria.",
+  "cta_title": "Tooth pain or a wisdom tooth troubling you?",
+  "cta_sub": "Call Dent Horizon, Sector 57 Gurugram, for a specialist consultation.",
+  "seo_title": "Dent Horizon Dental Clinic, Sector 57 Gurugram — Implants, Oral Surgery & Kids Dentistry",
+  "seo_desc": "Dent Horizon Dental Clinic, 3503 Sector 57 Gurugram. ISO 9001:2015 certified, 5.0 rated (543 Google reviews). Dr. Vimanyu Kataria MDS & Dr. Shikha Kataria MDS. Call 092207 62256."
+ },
+ "images": {
+  "hero": "3845763.jpg",
+  "about": "3845806.jpg",
+  "doctor": "3881313.jpg",
+  "gallery": [
+   "3881353.jpg",
+   "3884093.jpg",
+   "4269361.jpg",
+   "4269362.jpg",
+   "4269370.jpg",
+   "4269692.jpg",
+   "4269693.jpg",
+   "4687905.jpg"
+  ]
+ }
+}
